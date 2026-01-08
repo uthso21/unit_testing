@@ -1,0 +1,3 @@
+C:/Users/Acer/Downloads/3-2/CSE 3206/Testing/build/CMakeFiles/runTests.dir
+C:/Users/Acer/Downloads/3-2/CSE 3206/Testing/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Acer/Downloads/3-2/CSE 3206/Testing/build/CMakeFiles/ZERO_CHECK.dir
